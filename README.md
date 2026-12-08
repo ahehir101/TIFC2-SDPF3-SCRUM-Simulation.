@@ -101,6 +101,7 @@ Using the Titanic dataset:
 | Feature Engineering | Product Backlog |
 | Exploratory Analysis | Product Backlog |
 | Visualisation | Product Backlog |
+| Presentation | Product Backlog |
 
 ---
 
