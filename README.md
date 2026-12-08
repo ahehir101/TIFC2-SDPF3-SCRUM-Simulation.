@@ -96,11 +96,11 @@ Using the Titanic dataset:
 
 | Task | Status |
 |------|--------|
-| Data Collection | Backlog |
+| Data Collection | Done |
 | Data Cleaning | In Progress |
-| Feature Engineering | Backlog |
-| Exploratory Analysis | Ready |
-| Visualisation | Ready |
+| Feature Engineering | Product Backlog |
+| Exploratory Analysis | Product Backlog |
+| Visualisation | Product Backlog |
 
 ---
 
